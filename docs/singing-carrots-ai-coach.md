@@ -219,6 +219,17 @@ For breath-control work the coach may give you a **"hold this note"** exercise: 
 
 Holding a note here earns the **same sustain levels and carrot points** as the standalone [Sustain Training](singing-carrots-sustain-training.md) page - one level for every 5 seconds held - and they count toward the same daily stats, best day, and weekly leaderboard. When a hold earns carrots, a quiet "+N carrots" line appears under the result.
 
+### Harmony exercises (two parts)
+
+The coach can write a short exercise with **two parts**: the app plays one line and you sing a different one, for example the app plays C-D-E while you sing E-F-G. Only your part is scored. Ask the coach for a harmony exercise, or it may suggest one when harmony singing is one of your goals.
+
+- **Plans:** Self-Study and Guided Edition. Not part of the Starter Edition or the single $5 lesson; there the coach says so in one sentence if you ask and, during practice, offers an exercise with chords instead.
+- **Headphones are required.** Before the first harmony sound of a lesson the page asks: "Harmony exercises need headphones, or the app hears the other part instead of you. Are you wearing headphones?" Answer **Yes, I am** to continue. **Not now** switches harmony off for that lesson and the coach carries on with ordinary exercises.
+- **Four buttons:** **Hear my part**, **Hear other part** (it reads **Hear drone** when the other part is one held note), **Hear both**, and **Sing my part**. While you sing, the app plays the other part.
+- **On the chart** your notes and the other part are drawn in two colors ("Your part" / "Other part"); in the stave view the two parts appear as two staves, the higher one on top.
+- **Results:** you get the usual accuracy for your own line. When your voice spent most of a note on the other part, the result says so ("On note 3 your voice followed the other part."). When a take sits mostly on the other part and the app also detects its own sound in the microphone, the take is called unclear, is not held against you, and harmony ends for that lesson. A take with too little signal is also unclear, and you can try again.
+- Works in the browser and in the iPhone and Android apps.
+
 ---
 
 ## Challenges (Competitive Play)
